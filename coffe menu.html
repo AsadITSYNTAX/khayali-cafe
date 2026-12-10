@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Khayali Cafe</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #FAF6F0;
+            color: #2C1E16;
+            font-family: Georgia, serif;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            border-bottom: 1px solid #E2D6C5;
+            padding: 24px 0;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #2C1E16;
+            text-decoration: none;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #4A3525;
+            margin-right: 22px;
+            font-size: 16px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #C86D51;
+            font-weight: 600;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 55px 0 40px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 12px;
+            color: #2C1E16;
+        }
+
+        .hero p {
+            max-width: 580px;
+            margin: 0 auto;
+            font-size: 17px;
+            color: #5C4738;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .menu-section {
+            padding: 25px 0 35px;
+        }
+
+        .menu-section h2 {
+            font-size: 28px;
+            color: #2C1E16;
+            border-bottom: 2px solid #E2D6C5;
+            padding-bottom: 10px;
+            margin-bottom: 24px;
+        }
+
+        .menu-item {
+            background-color: #EFE7DC;
+            border: 1px solid #E2D6C5;
+            border-radius: 10px;
+            padding: 20px 24px;
+            margin-bottom: 16px;
+        }
+
+        .menu-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 14px;
+            display: block;
+            background-color: #E2D6C5;
+        }
+
+        .menu-item h3 {
+            font-size: 20px;
+            color: #2C1E16;
+            margin-bottom: 6px;
+        }
+
+        .price {
+            float: right;
+            color: #C86D51;
+            font-weight: bold;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .menu-item p {
+            font-size: 15px;
+            color: #5C4738;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        footer {
+            border-top: 1px solid #E2D6C5;
+            padding: 35px 0;
+            margin-top: 20px;
+            text-align: center;
+            font-size: 14px;
+            color: #5C4738;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        footer p {
+            margin-bottom: 6px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">Khayali Cafe</a>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <h1>Our Coffee Menu</h1>
+            <p>
+                Thoughtfully roasted beans, slow-brewed classics, and fresh bakes crafted to pair with unhurried moments.
+            </p>
+        </section>
+
+        <section class="menu-section">
+            <h2>Hot Coffee</h2>
+
+            <div class="menu-item">
+                <img src="./images/pexels-sikunovruslan-20444220.jpg" alt="Khayali House Espresso">
+                <h3>Khayali House Espresso <span class="price">Rs. 450</span></h3>
+                <p>Rich, velvety double shot pulled from our signature medium-dark roast with notes of toasted almond and cocoa.</p>
+            </div>
+
+            <div class="menu-item">
+                <img src="./images/pexels-esra-afsar-123882149-27908740.jpg" alt="Cardamom Cortado">
+                <h3>Cardamom Cortado <span class="price">Rs. 580</span></h3>
+                <p>Equal parts warm silky milk and bold espresso infused with freshly ground green cardamom.</p>
+            </div>
+
+            <div class="menu-item">
+                <img src="./images/pexels-sikunovruslan-20444220.jpg" alt="Classic Cappuccino">
+                <h3>Classic Cappuccino <span class="price">Rs. 620</span></h3>
+                <p>Traditional espresso topped with a thick, airy layer of steamed micro-foam and a dusting of dark cocoa.</p>
+            </div>
+
+            <div class="menu-item">
+                <img src="./images/pexels-shameel-mukkath-3421394-5112643.jpg" alt="Honey Cinnamon Latte">
+                <h3>Honey Cinnamon Latte <span class="price">Rs. 680</span></h3>
+                <p>Smooth espresso combined with steamed milk, wildflower honey, and a gentle hint of Ceylon cinnamon.</p>
+            </div>
+
+            <div class="menu-item">
+                <img src="./images/pexels-pixabay-459489.jpg" alt="Hand-Poured Filter Coffee">
+                <h3>Hand-Poured Filter Coffee <span class="price">Rs. 550</span></h3>
+                <p>Single-origin beans brewed slowly to order for a clean, aromatic, and delicate cup.</p>
+            </div>
+        </section>
+
+        <section class="menu-section">
+            <h2>Cold Brews & Iced</h2>
+
+            <div class="menu-item">
+                <img src="./images/pexels-hannaauramenka-8567650.jpg" alt="18-Hour Slow Cold Brew">
+                <h3>18-Hour Slow Cold Brew <span class="price">Rs. 650</span></h3>
+                <p>Steeped overnight in cool filtered water for a naturally sweet, low-acidity, and bold finish over ice.</p>
+            </div>
+
+            <div class="menu-item">
+                <img src="images/pexels-esra-afsar-123882149-27908740.jpg" alt="Iced Rose & Vanilla Latte">
+                <h3>Iced Rose & Vanilla Latte <span class="price">Rs. 750</span></h3>
+                <p>Chilled espresso shaken with organic milk, house-made vanilla syrup, and a subtle touch of rosewater.</p>
+            </div>
+
+            <div class="menu-item">
+                <img src="images/pexels-christopher-welsch-leveroni-2150186467-37125860.jpg" alt="Espresso Tonic">
+                <h3>Espresso Tonic <span class="price">Rs. 700</span></h3>
+                <p>Crisp botanical tonic water over ice, topped with a bright shot of espresso and a twist of orange peel.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Opening Hours: Daily, 8:00 AM – 10:00 PM</p>
+            <p>Address: 42 Gulmohar Lane, Arts District</p>
+            <p> 2026 Khayali Cafe. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- SIMPLE INTERNAL JAVASCRIPT -->
+    <script>
+        let items = document.querySelectorAll(".menu-item");
+        let i = 0;
+
+        while (i < items.length) {
+            let item = items[i];
+
+            item.onclick = function () {
+                let title = item.querySelector("h3").innerText;
+                let price = item.querySelector(".price").innerText;
+
+                if (price === "Rs. 750") {
+                    alert("Signature Special: " + title);
+                } else {
+                    alert("You selected: " + title);
+                }
+            };
+
+            i = i + 1;
+        }
+    </script>
+
+</body>
+</html>

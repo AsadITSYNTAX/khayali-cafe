@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Special Offers | Khayali Cafe</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #FAF6F0;
+            color: #2C1E16;
+            font-family: Georgia, serif;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            border-bottom: 1px solid #E2D6C5;
+            padding: 24px 0;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #2C1E16;
+            text-decoration: none;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #4A3525;
+            margin-right: 22px;
+            font-size: 16px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #C86D51;
+            font-weight: 600;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 55px 0 40px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 12px;
+            color: #2C1E16;
+        }
+
+        .hero p {
+            max-width: 580px;
+            margin: 0 auto;
+            font-size: 17px;
+            color: #5C4738;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .offers-section {
+            padding: 25px 0 35px;
+        }
+
+        .offers-section h2 {
+            font-size: 28px;
+            color: #2C1E16;
+            border-bottom: 2px solid #E2D6C5;
+            padding-bottom: 10px;
+            margin-bottom: 24px;
+        }
+
+        .offer-item {
+            background-color: #EFE7DC;
+            border: 1px solid #E2D6C5;
+            border-radius: 10px;
+            padding: 20px 24px;
+            margin-bottom: 18px;
+        }
+
+        .offer-item img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 14px;
+            display: block;
+            background-color: #E2D6C5;
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: #C86D51;
+            color: #FAF6F0;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 4px 10px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .offer-item h3 {
+            font-size: 21px;
+            color: #2C1E16;
+            margin-bottom: 6px;
+        }
+
+        .price {
+            float: right;
+            color: #C86D51;
+            font-weight: bold;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .old-price {
+            color: #8C7362;
+            text-decoration: line-through;
+            font-weight: normal;
+            font-size: 15px;
+            margin-right: 6px;
+        }
+
+        .offer-item p {
+            font-size: 15px;
+            color: #5C4738;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        footer {
+            border-top: 1px solid #E2D6C5;
+            padding: 35px 0;
+            margin-top: 20px;
+            text-align: center;
+            font-size: 14px;
+            color: #5C4738;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        footer p {
+            margin-bottom: 6px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">Khayali Cafe</a>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <h1>Special Coffee Offers</h1>
+            <p>
+                Seasonal bundles and daily coffee deals crafted to make your slow mornings and evening conversations even warmer.
+            </p>
+        </section>
+
+        <section class="offers-section">
+            <h2>Current Deals</h2>
+
+            <div class="offer-item">
+                <img src="./images/pexels-myfoodie-2568452.jpg" alt="Morning Quiet Brew Deal">
+                <span class="badge">8:00 AM – 11:00 AM</span>
+                <h3>Morning Quiet Brew <span class="price"><span class="old-price">Rs. 620</span> Rs. 450</span></h3>
+                <p>Start your day slowly with any freshly brewed Classic Cappuccino or Hand-Poured Filter Coffee at a special early-bird price.</p>
+            </div>
+
+            <div class="offer-item">
+                <img src="./images/pexels-julieaagaard-2351275.jpg" alt="Two Cups & Conversations Bundle">
+                <span class="badge">ALL DAY DEAL</span>
+                <h3>Two Cups & Conversations <span class="price"><span class="old-price">Rs. 1,260</span> Rs. 990</span></h3>
+                <p>Bring a friend and enjoy any two signature hot coffees of your choice, freshly pulled and served at your table.</p>
+            </div>
+
+            <div class="offer-item">
+                <img src="./images/pexels-wendywei-2813135.jpg" alt="Afternoon Iced Refreshment">
+                <span class="badge">2:00 PM – 5:00 PM</span>
+                <h3>Afternoon Iced Refreshment <span class="price"><span class="old-price">Rs. 750</span> Rs. 580</span></h3>
+                <p>Cool down during warm afternoons with our 18-Hour Slow Cold Brew or Iced Rose & Vanilla Latte over crystal ice.</p>
+            </div>
+
+            <div class="offer-item">
+                <img src="./images/pexels-dariaobymaha-1691924.jpg" alt="Khayali Evening Duo">
+                <span class="badge">WEEKEND SPECIAL</span>
+                <h3>Khayali Evening Duo <span class="price"><span class="old-price">Rs. 1,360</span> Rs. 1,100</span></h3>
+                <p>Two Honey Cinnamon Lattes or Cardamom Cortados paired together for unhurried weekend evenings in the Arts District.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Opening Hours: Daily, 8:00 AM – 10:00 PM</p>
+            <p>Address: 42 Gulmohar Lane, Arts District</p>
+            <p>&copy; 2026 Khayali Cafe. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- SIMPLE INTERNAL JAVASCRIPT -->
+    <script>
+        let offers = document.querySelectorAll(".offer-item");
+        let i = 0;
+
+        while (i < offers.length) {
+            let offer = offers[i];
+
+            offer.onclick = function () {
+                let badge = offer.querySelector(".badge").innerText;
+                let title = offer.querySelector("h3").innerText;
+
+                if (badge === "ALL DAY DEAL") {
+                    alert("Available anytime! You claimed: " + title);
+                } else {
+                    alert("Limited-time offer (" + badge + "): " + title);
+                }
+            };
+
+            i = i + 1;
+        }
+    </script>
+
+</body>
+</html>

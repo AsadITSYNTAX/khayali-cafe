@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Khayali Cafe</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #FAF6F0;
+            color: #2C1E16;
+            font-family: Georgia, serif;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            border-bottom: 1px solid #E2D6C5;
+            padding: 24px 0;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #2C1E16;
+            text-decoration: none;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #4A3525;
+            margin-right: 22px;
+            font-size: 16px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #C86D51;
+            font-weight: 600;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 55px 0 40px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 12px;
+            color: #2C1E16;
+        }
+
+        .hero p {
+            max-width: 580px;
+            margin: 0 auto;
+            font-size: 17px;
+            color: #5A4336;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .gallery-section {
+            padding: 25px 0 35px;
+        }
+
+        .gallery-section h2 {
+            font-size: 28px;
+            color: #2C1E16;
+            border-bottom: 2px solid #E2D6C5;
+            padding-bottom: 10px;
+            margin-bottom: 24px;
+        }
+
+        .gallery-card {
+            background-color: #EFE7DC;
+            border: 1px solid #E2D6C5;
+            border-radius: 10px;
+            padding: 20px 24px;
+            margin-bottom: 20px;
+        }
+
+        .gallery-card img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 6px;
+            margin-bottom: 14px;
+            display: block;
+            background-color: #E2D6C5;
+        }
+
+        .gallery-card h3 {
+            font-size: 21px;
+            color: #2C1E16;
+            margin-bottom: 6px;
+        }
+
+        .gallery-card p {
+            font-size: 15px;
+            color: #6B5344;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        footer {
+            border-top: 1px solid #E2D6C5;
+            padding: 35px 0;
+            margin-top: 20px;
+            text-align: center;
+            font-size: 14px;
+            color: #5A4336;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        footer p {
+            margin-bottom: 6px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">Khayali Cafe</a>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <h1>Moments at Khayali Cafe</h1>
+            <p>
+                Visual glimpses of our slow-poured brews, delicate latte art, freshly roasted beans, and quiet corners made for unhurried thoughts.
+            </p>
+        </section>
+
+        <section class="gallery-section">
+            <h2>Coffee &amp; Atmosphere</h2>
+
+            <div class="gallery-card">
+                <img src="./images/pexels-erickfoto-36673080.jpg" alt="Morning Pour-Over">
+                <h3>Morning Pour-Over</h3>
+                <p>Single-origin beans blooming slowly in warm filtered water as sunlight fills the front window.</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="./images/pexels-shameel-mukkath-3421394-5112643.jpg" alt="Velvet Latte Art">
+                <h3>Velvet Latte Art</h3>
+                <p>Silky steamed milk poured carefully over our rich house espresso for a smooth, balanced cup.</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="./images/pexels-orlovamaria-4913342.jpg" alt="The Reading Corner">
+                <h3>The Reading Corner</h3>
+                <p>Warm wooden tables, soft ambient light, and shelves of poetry and art books waiting to be explored.</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="./images/pexels-nazli-gaylan-azili-49565143-35159094.jpg" alt="Freshly Roasted Beans">
+                <h3>Freshly Roasted Beans</h3>
+                <p>Small-batch roasted every week to bring out deep notes of dark cocoa, toasted almond, and warm spice.</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="./images/pexels-mizunokozuki-13736111.jpg" alt="Iced Spanish Latte">
+                <h3>Iced Spanish Latte</h3>
+                <p>Chilled espresso layered over sweet condensed milk and crystal ice for warm afternoon breaks.</p>
+            </div>
+
+            <div class="gallery-card">
+                <img src="./images/pexels-nastyasensei-66707-2575835.jpg" alt="Evening Espresso">
+                <h3>Evening Espresso</h3>
+                <p>A quiet golden-crema shot served at dusk to inspire late conversations and creative sketches.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Open Daily: 8:00 AM – 10:00 PM</p>
+            <p>Address: 124 Roastery Lane, Old Town</p>
+            <p>&copy; 2026 Khayali Cafe. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- SIMPLE INTERNAL JAVASCRIPT -->
+    <script>
+        let cards = document.querySelectorAll(".gallery-card");
+        let i = 0;
+
+        while (i < cards.length) {
+            let card = cards[i];
+
+            card.onclick = function () {
+                let title = card.querySelector("h3").innerText;
+
+                if (title === "The Reading Corner") {
+                    alert("Our quietest spot — come read a book with a warm cup!");
+                } else {
+                    alert("Viewing photo: " + title);
+                }
+            };
+
+            i = i + 1;
+        }
+    </script>
+
+</body>
+</html>

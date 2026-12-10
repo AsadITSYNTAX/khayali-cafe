@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Now | Khayali Cafe</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #FAF6F0;
+            color: #2C1E16;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            border-bottom: 1px solid #E2D6C5;
+            padding: 24px 0;
+        }
+
+        .logo {
+            font-family: 'Georgia', serif;
+            font-size: 26px;
+            font-weight: bold;
+            color: #2C1E16;
+            text-decoration: none;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #2C1E16;
+            margin-right: 20px;
+            font-size: 16px;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #C86D51;
+            font-weight: 600;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 55px 0 40px;
+        }
+
+        .hero h1 {
+            font-family: 'Georgia', serif;
+            font-size: 40px;
+            margin-bottom: 12px;
+            color: #2C1E16;
+        }
+
+        .hero p {
+            max-width: 580px;
+            margin: 0 auto;
+            font-size: 17px;
+            color: #5C493E;
+        }
+
+        .order-section {
+            padding: 15px 0 45px;
+        }
+
+        .order-box {
+            background-color: #EFE7DC;
+            border: 1px solid #E2D6C5;
+            border-radius: 8px;
+            padding: 28px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 15px;
+            font-weight: 600;
+            color: #2C1E16;
+            margin-bottom: 6px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 14px;
+            background-color: #FAF6F0;
+            border: 1px solid #E2D6C5;
+            border-radius: 6px;
+            font-size: 15px;
+            color: #2C1E16;
+            font-family: inherit;
+        }
+
+        .form-group textarea {
+            height: 110px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            display: inline-block;
+            background-color: #C86D51;
+            color: #FFFFFF;
+            border: none;
+            border-radius: 6px;
+            padding: 13px 28px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            font-family: inherit;
+        }
+
+        footer {
+            border-top: 1px solid #E2D6C5;
+            padding: 35px 0;
+            margin-top: 20px;
+            text-align: center;
+            font-size: 14px;
+            color: #5C493E;
+        }
+
+        footer p {
+            margin-bottom: 6px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">Khayali Cafe</a>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <h1>Order Your Coffee</h1>
+            <p>
+                Freshly roasted and brewed to order. Choose your favorite cup below for quick cafe pickup or warm doorstep delivery.
+            </p>
+        </section>
+
+        <section class="order-section">
+            <div class="order-box">
+                <form action="#" method="post">
+                    <div class="form-group">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+92 300 1234567" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="coffee">Select Coffee</label>
+                        <select id="coffee" name="coffee" required>
+                            <option value="Classic Espresso">Classic Espresso - Rs. 420</option>
+                            <option value="Honey Cortado">Honey Cortado - Rs. 520</option>
+                            <option value="Velvety Cappuccino">Velvety Cappuccino - Rs. 580</option>
+                            <option value="Cardamom Latte">Cardamom Latte - Rs. 620</option>
+                            <option value="Dark Mocha">Dark Mocha - Rs. 650</option>
+                            <option value="Slow-Steeped Cold Brew">Slow-Steeped Cold Brew - Rs. 550</option>
+                            <option value="Iced Spanish Latte">Iced Spanish Latte - Rs. 640</option>
+                            <option value="Vanilla Sweet Cream Cold Brew">Vanilla Sweet Cream Cold Brew - Rs. 680</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="size">Cup Size</label>
+                        <select id="size" name="size">
+                            <option value="Regular">Regular</option>
+                            <option value="Large">Large</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="quantity">Quantity</label>
+                        <input type="number" id="quantity" name="quantity" min="1" value="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="order-type">Order Type</label>
+                        <select id="order-type" name="order-type">
+                            <option value="Pickup at Cafe">Pickup at Cafe</option>
+                            <option value="Home Delivery">Home Delivery</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notes">Delivery Address or Notes</label>
+                        <textarea id="notes" name="notes" placeholder="Enter your delivery address or special brewing instructions..."></textarea>
+                    </div>
+
+                    <input type="submit" class="submit-btn" value="Place Order">
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Monday – Friday: 7:00 AM – 8:00 PM | Saturday – Sunday: 8:00 AM – 9:00 PM</p>
+            <p>Address: 123 Roastery Lane, Coffee District</p>
+            <p>&copy; 2026 Khayali Cafe. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- SIMPLE INTERNAL JAVASCRIPT -->
+    <script>
+        let form = document.querySelector("form");
+
+        form.onsubmit = function () {
+            let name = document.getElementById("fullname").value;
+            let coffee = document.getElementById("coffee").value;
+            let size = document.getElementById("size").value;
+            let qty = document.getElementById("quantity").value;
+            let type = document.getElementById("order-type").value;
+            let notes = document.getElementById("notes").value;
+
+            let price = 0;
+
+            if (coffee === "Classic Espresso") {
+                price = 420;
+            } else if (coffee === "Honey Cortado") {
+                price = 520;
+            } else if (coffee === "Velvety Cappuccino") {
+                price = 580;
+            } else if (coffee === "Cardamom Latte") {
+                price = 620;
+            } else if (coffee === "Dark Mocha") {
+                price = 650;
+            } else if (coffee === "Slow-Steeped Cold Brew") {
+                price = 550;
+            } else if (coffee === "Iced Spanish Latte") {
+                price = 640;
+            } else {
+                price = 680;
+            }
+
+            if (size === "Large") {
+                price = price + 100;
+            }
+
+            let total = 0;
+            let count = 0;
+
+            while (count < qty) {
+                total = total + price;
+                count = count + 1;
+            }
+
+            if (type === "Home Delivery" && notes === "") {
+                alert("Please enter your delivery address in the notes box!");
+                return false;
+            } else {
+                alert("Thank you, " + name + "! Order: " + qty + "x " + size + " " + coffee + " (" + type + "). Total: Rs. " + total);
+                form.reset();
+                return false;
+            }
+        };
+    </script>
+
+</body>
+</html>

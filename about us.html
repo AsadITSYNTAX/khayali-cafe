@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Khayali Cafe</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: beige;
+            color: #2C1E16;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            border-bottom: 1px solid #E5DDD3;
+            padding: 24px 0;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-family: Georgia, serif;
+            font-size: 26px;
+            font-weight: bold;
+            color: #2C1E16;
+            text-decoration: none;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #4A3525;
+            margin-left: 24px;
+            font-size: 16px;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #C86D51;
+            font-weight: 600;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 0 45px;
+        }
+
+        .hero h1 {
+            font-family: Georgia, serif;
+            font-size: 40px;
+            margin-bottom: 14px;
+            color: #2C1E16;
+        }
+
+        .hero p {
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 18px;
+            color: #5C4738;
+        }
+
+        .story {
+            padding: 30px 0 50px;
+        }
+
+        .story h2 {
+            font-family: Georgia, serif;
+            font-size: 28px;
+            margin-bottom: 16px;
+        }
+
+        .story p {
+            margin-bottom: 18px;
+            font-size: 16px;
+            color: #3D2B20;
+        }
+
+        .story img {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-top: 15px;
+            display: block;
+            background-color: #EFE7DC;
+        }
+
+        .values {
+            padding: 30px 0 60px;
+        }
+
+        .values h2 {
+            font-family: Georgia, serif;
+            font-size: 28px;
+            text-align: center;
+            margin-bottom: 28px;
+        }
+
+        .value-box {
+            background-color: #F2EBE1;
+            padding: 26px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .value-box h3 {
+            font-family: Georgia, serif;
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: #2C1E16;
+        }
+
+        .value-box p {
+            font-size: 15px;
+            color: #5C4738;
+        }
+
+        footer {
+            border-top: 1px solid #E5DDD3;
+            padding: 35px 0;
+            text-align: center;
+            font-size: 14px;
+            color: #5C4738;
+        }
+
+        footer p {
+            margin-bottom: 6px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <a href="index.html" class="logo">Khayali Cafe</a>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <h1>About Khayali Cafe</h1>
+            <p>
+                "Khayali" means thoughtful and imaginative — a quiet corner where good coffee inspires unhurried ideas and warm conversations.
+            </p>
+        </section>
+
+        <section class="story">
+            <h2>Our Story</h2>
+            <p>
+                Founded with a simple love for honest coffee and peaceful mornings, Khayali Cafe was created as a neighborhood retreat away from the rush of everyday life. Whether you come to read a book, sketch in a notebook, or catch up with an old friend, our doors are always open.
+            </p>
+            <p>
+                Every cup we serve is crafted from ethically sourced beans and brewed with care. We believe that great coffee does not need to be complicated — just fresh, warm, and served with a welcoming smile.
+            </p>
+            <img src="images/pexels-esranurkalay-14251130.jpg" alt="Khayali Cafe">
+        </section>
+
+        <section class="values">
+            <h2>Our Values</h2>
+            <div class="value-box">
+                <h3>Freshly Roasted</h3>
+                <p>We roast our coffee beans in small weekly batches to bring out rich, natural flavors in every cup.</p>
+            </div>
+            <div class="value-box">
+                <h3>Slow Brewed</h3>
+                <p>From hand-poured filter coffee to smooth espresso, we take our time so you can enjoy yours.</p>
+            </div>
+            <div class="value-box">
+                <h3>Cozy Space</h3>
+                <p>Warm lighting, wooden tables, and calm music designed to make you feel right at home.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p><strong>Opening Hours:</strong> Daily, 8:00 AM – 10:00 PM</p>
+            <p><strong>Address:</strong> 42 Gulmohar Lane, Arts District</p>
+            <p>&copy; 2026 Khayali Cafe. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- INTERNAL JAVASCRIPT -->
+    <script>
+        let boxes = document.querySelectorAll(".value-box");
+        let i = 0;
+
+        while (i < boxes.length) {
+            let box = boxes[i];
+
+            box.onclick = function () {
+                let title = box.querySelector("h3").innerText;
+
+                if (title === "Freshly Roasted") {
+                    alert("Our beans are roasted fresh every single week!");
+                } else if (title === "Slow Brewed") {
+                    alert("Every cup is brewed with patience and care.");
+                } else {
+                    alert("Come relax in our cozy, quiet cafe space!");
+                }
+            };
+
+            i = i + 1;
+        }
+    </script>
+
+</body>
+</html>
